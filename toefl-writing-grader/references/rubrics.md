@@ -1,12 +1,13 @@
 # 官方评分标准与考官评审要点
 
-来源：ETS《Writing Scoring Guide》（Write an Email / Write for an Academic Discussion，Copyright © 2025 ETS）与《The Official Guide to the TOEFL iBT Test: Pocket Edition》Chapter 4。
+来源：ETS《Writing Scoring Guide》（Write an Email / Write for an Academic Discussion，Copyright © 2025 ETS）、《The Official Guide to the TOEFL iBT Test: Pocket Edition》Chapter 4，以及 ETS 高阶教师培训（TOEFL Advanced Educator Development Program，2025.11 上海）发布的分档评分样本与官方批注（样本全文见 [scored-samples.md](scored-samples.md)）。
 
 ## 目录
 
 - [Write an Email 评分标准（0–5）](#write-an-email-评分标准05)
 - [Write for an Academic Discussion 评分标准（0–5）](#write-for-an-academic-discussion-评分标准05)
 - [考官评审要点（OG 原文提炼）](#考官评审要点og-原文提炼)
+- [ETS 培训新增要点（2025.11）](#ets-培训新增要点202511)
 - [原始分 → 等级分（1–6）换算](#原始分--等级分16换算)
 
 ---
@@ -106,6 +107,34 @@ The response reflects an ineffective attempt to contribute to the online discuss
 - 必须 "make a contribution in your own words"：可以同意某位同学，但必须补充对方没说过的理由、例子或角度；也可完全不提同学、直接给新角度。
 - 帖子**不强制分段**，但 ideas must be well connected, coherent, and clear。
 - 空话套话直接压分："If you use a lot of words and sentences that are not well connected, do not support each other, or do not add up to a clear point of view, or if you develop empty ideas, you will receive a low score."
+
+---
+
+## ETS 培训新增要点（2025.11）
+
+来自 ETS 高阶教师培训（上海）的分档样本评分练习与专家讲解；配套样本全文与批注见 [scored-samples.md](scored-samples.md)。
+
+### 两题型共通：整体评分（holistic scoring）
+
+- 判断一篇回应，要把**任务完成、展开质量、语言表达、社交规范**放在一起看：某句出现错误，须进一步判断它**对意义和沟通产生了什么影响**，而非见错即压分。两个题型的官方 5 分样本都含拼写/词形错误（如 inconvinient、literaure、Social medias），仍获满分。
+- 反向同样成立：语言干净但内容不充分，到不了高档。
+- 反馈要双轨：指出局部问题的同时，辨认学生**已经展现出的能力**，据此决定"下一步先练什么"。
+
+### Write an Email 新增要点
+
+- **"提到要点 ≠ 完成要点"**：3 分样本写了"give negative effect"，ETS 批注 "there is no explanation as to what specific effects were being noticed"。判断（"有影响"）之后必须有**具体后果**支撑，才算完成 explain 要点。
+- **建议要具体可执行**：4 分样本的缺口是建议只复述题目措辞（"improve the maintenance"），没有说明具体做什么。5 分样本的建议（修机器、打扫）很简单，但与问题、影响一一对应。
+- **三个要点不必平均分配篇幅**，篇幅服务于信息需要；不要求照搬固定版式。
+- **语气随收件人关系调整**：写给朋友自然轻松，写给教授/负责人需相应正式；社交规范看的是匹配度而非套话。
+- **收件人视角自检三问**：①能否迅速知道写信目的？②是否理解问题及其后果？③是否明白写信人希望我做什么？
+
+### Write for an Academic Discussion 新增要点
+
+- **4→5 靠深化而非堆量**：4 分样本两个例子都相关，但 "neither are developed effectively to the extent that a 5 would be warranted"。修改路径是选取一个已有例子讲清因果链，而非加第三个例子。
+- **不必大篇幅复述两位同学的观点**——"贡献有限，浪费时间"。可以同意/反对/部分同意或直接给新角度，重点是用自己的语言形成相关、清楚、有支撑的回应。
+- **不强制独立结尾段**：学术讨论是限时讨论帖，理由尚未解释充分时，优先补足支撑比重复观点更有价值。
+- **切题看"如何参与讨论"**：5 分样本大谈短视频、电影、电视，但始终服务于解释文学的影响——谈其他媒介不算跑题，看它是否在推进论证。
+- **复盘追踪支持链**：不只检查题目关键词是否出现，要追问"提出了什么判断？理由和例子是否真正支持了这个判断？"（3 分样本的例子就没有支撑住其结论。）
 
 ---
 
